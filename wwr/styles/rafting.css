@@ -325,3 +325,225 @@ footer {
     width: 30px;
     height: auto;
 }
+
+/* HOME GRID - NEWSLETTER + CTA */
+.home-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    padding: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.home-newsletter {
+    background-color: var(--background-color);
+    padding: 20px;
+    border-radius: 8px;
+    border: 1px solid var(--text-color);
+}
+
+.home-newsletter h2 {
+    color: var(--primary-color);
+    margin-bottom: 10px;
+}
+
+.home-newsletter p {
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.home-newsletter form {
+    display: grid;
+    gap: 12px;
+}
+
+.home-newsletter label {
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.home-newsletter input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid var(--text-color);
+    border-radius: 6px;
+    font-size: 1rem;
+}
+
+.home-newsletter button {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 6px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.cta {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 30px 20px;
+    border-radius: 8px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.cta p {
+    line-height: 1.6;
+}
+
+.cta a {
+    background-color: white;
+    color: var(--primary-color);
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* HOME - PURPOSE AND OFFERINGS */
+.purpose {
+    padding: 35px 30px;
+    text-align: center;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.purpose h2 {
+    color: var(--primary-color);
+    margin-bottom: 25px;
+    padding-bottom: 10px;
+    border-bottom: 3px solid var(--secondary-color);
+}
+
+.purpose-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    text-align: left;
+}
+
+.purpose-grid article {
+    background-color: var(--background-color);
+    border-radius: 8px;
+    padding: 20px;
+    border: 1px solid var(--text-color);
+}
+
+.purpose-grid img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+.purpose-grid h3 {
+    color: var(--accent-color);
+    margin-bottom: 10px;
+}
+
+.purpose-grid p {
+    line-height: 1.6;
+}
+
+/* TRIPS PAGE */
+.trips-title {
+    color: var(--primary-color);
+    font-size: 32px;
+    text-align: center;
+    padding: 35px 20px 10px;
+}
+
+.trips {
+    padding: 20px 30px 35px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.trips h2 {
+    color: var(--primary-color);
+    text-align: center;
+    margin-bottom: 25px;
+    padding-bottom: 10px;
+    border-bottom: 3px solid var(--secondary-color);
+}
+
+.trips-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 25px;
+}
+
+.trips-grid article {
+    background-color: var(--background-color);
+    border: 1px solid var(--text-color);
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.trips-grid img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 6px;
+    margin-bottom: 15px;
+}
+
+.trips-grid h3 {
+    color: var(--accent-color);
+    margin-bottom: 10px;
+}
+
+.trips-grid p {
+    line-height: 1.6;
+    margin-bottom: 12px;
+}
+
+.trips-grid ul {
+    padding-left: 20px;
+    line-height: 1.6;
+}
+
+/* TRIPS TABLE */
+.summary {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 30px 40px;
+    text-align: center;
+}
+
+.summary h2 {
+    color: var(--primary-color);
+    margin-bottom: 20px;
+}
+
+.summary table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.summary caption {
+    font-weight: bold;
+    margin-bottom: 12px;
+    color: var(--text-color);
+}
+
+.summary th,
+.summary td {
+    border: 1px solid var(--text-color);
+    padding: 12px;
+    text-align: center;
+}
+
+.summary thead th {
+    background-color: var(--primary-color);
+    color: white;
+}
